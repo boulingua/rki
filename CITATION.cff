@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: Bitte beim Zitieren dieser Übungsfassung den verwendeten Stand und die einzelne Unterrichtseinheit
+  angeben.
+title: Russisch lernen · Offene Übungsfassung
+abstract: Zwanzig Kurse für Russisch mit insgesamt 240 Unterrichtseinheiten und 240 Prüfungsübungen.
+  Deutsche Arbeitsaufträge, Lesetexte, Lernblätter, Folien und digitale Übungen. Die Niveaustufen
+  sind Vorschläge.
+type: dataset
+authors:
+- family-names: Le Boulanger
+  given-names: S.
+repository-code: https://github.com/boulingua/rki
+url: https://boulingua.github.io/rki/
+license:
+- MIT
+- CC-BY-SA-4.0
+keywords:
+- Russisch
+- rki
+- Fremdsprachenunterricht
+- Lesen
+- Unterrichtsmaterialien
+- GER
